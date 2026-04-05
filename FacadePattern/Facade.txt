@@ -1,0 +1,14 @@
+El patrón Facade (Fachada) es un patrón estructural que proporciona una interfaz simplificada y unificada para un conjunto de subsistemas complejos, ocultando la complejidad interna y haciendo que el uso global del sistema sea mucho más sencillo para el cliente.
+
+¿Qué hace el patrón Facade?
+	- Encapsula la lógica de varios subsistemas (clases, módulos, librerías) detrás de una sola clase o interfaz.
+	- Reduce el acoplamiento entre el cliente y los subsistemas, porque el cliente solo depende de la fachada, no de cada componente interno.
+	- Simplifica llamadas comunes que normalmente requieren coordinar varios objetos, convirtiéndolas en uno o pocos métodos de alto nivel.
+
+¿Cuándo usar el patrón Facade?
+Usa Facade cuando:
+	- Tienes un sistema complejo con muchas clases o módulos que los clientes deben coordinar manualmente (por ejemplo, un sistema de pedidos, multimedia, bancario, etc.).
+	- Quieres ocultar la complejidad interna para que otras capas (UI, servicios externos, tests) no dependan de tantas clases.
+	- Necesitas una API más simple y clara para casos de uso típicos (por ejemplo: “Comprar producto”, “Reproducir multimedia”, “Realizar transferencia bancaria”).
+
+Nota: No es necesario si el sistema ya es muy simple o no hay coordinación de múltiples subsistemas.
